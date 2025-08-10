@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animated, Responsive Website</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+    <!-- Header starts -->
+    <header>
+        <a href="#" class="logo">iMovies</a>
+        <ul class="nav">
+            <li><a href="#"><i class="fa-solid fa-house"></i></a></li>
+            <li><a href="#">Adults</a></li>
+            <li><a href="#">Kids</a></li>
+            <li><a href="#">Trend</a></li>
+            <li><a href="#">My List</a></li>
+        </ul>
+        <div class="search">
+            <input type="text" name="" id="" placeholder="Search">
+            <i class="fa-solid fa-magnifying-glass"></i>
+        </div>
+    </header>
+    <!-- header ends -->
+
+    <!-- banner starts -->
+     <div class="banner">
+        <!-- content starts -->
+        <div class="content the-little-mermaid active">
+            <img src="images/the-little-mermaid-title.png" class="movie-title" alt="">
+            <h4><span>2023</span><span><i>12+</i></span><span>2h 14min</span><span>Romance</span></h4>
+            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Numquam labore suscipit itaque dolore tempora architecto, ullam voluptatum at deleniti perspiciatis dolorum! Est veniam minus totam dolore sed consequuntur, at nemo. Lorem, ipsum dolor sit amet consectetur adipisicing elit. Laborum facere veritatis vel aut eos cumque pariatur ipsam magnam et accusamus! Repellat fuga explicabo eveniet maxime nobis dolor ipsam iusto tenetur.</p>
+            <div class="button">
+                <a href="#"><i class="fa-solid fa-play"></i>Watch</a>
+                <a href="#"><i class="fa-solid fa-plus"></i>My List</a>
+            </div>
+        </div>
+        <div class="content bg-65">
+            <img src="images/the-65-title.png" class="movie-title" alt="">
+            <h4><span>2023</span><span><i>15+</i></span><span>1h 33min</span><span>Action</span></h4>
+            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Numquam labore suscipit itaque dolore tempora
+                architecto, ullam voluptatum at deleniti perspiciatis dolorum! Est veniam minus totam dolore sed consequuntur,
+                at nemo. Lorem, ipsum dolor sit amet consectetur adipisicing elit. Laborum facere veritatis vel aut eos cumque
+                pariatur ipsam magnam et accusamus! Repellat fuga explicabo eveniet maxime nobis dolor ipsam iusto tenetur.</p>
+            <div class="button">
+                <a href="#"><i class="fa-solid fa-play"></i>Watch</a>
+                <a href="#"><i class="fa-solid fa-plus"></i>My List</a>
+            </div>
+        </div>
+        <div class="content the-covenant">
+            <img src="images/the-covenant-title.png" class="movie-title" alt="">
+            <h4><span>2023</span><span><i>12+</i></span><span>2h 30min</span><span>War/Action</span></h4>
+            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Numquam labore suscipit itaque dolore tempora
+                architecto, ullam voluptatum at deleniti perspiciatis dolorum! Est veniam minus totam dolore sed consequuntur,
+                at nemo. Lorem, ipsum dolor sit amet consectetur adipisicing elit. Laborum facere veritatis vel aut eos cumque
+                pariatur ipsam magnam et accusamus! Repellat fuga explicabo eveniet maxime nobis dolor ipsam iusto tenetur.</p>
+            <div class="button">
+                <a href="#"><i class="fa-solid fa-play"></i>Watch</a>
+                <a href="#"><i class="fa-solid fa-plus"></i>My List</a>
+            </div>
+        </div>
+        <div class="content the-black-demon">
+            <img src="images/the-black-demon-title.png" class="movie-title" alt="">
+            <h4><span>2023</span><span><i>16+</i></span><span>1h 40min</span><span>Thriller</span></h4>
+            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Numquam labore suscipit itaque dolore tempora
+                architecto, ullam voluptatum at deleniti perspiciatis dolorum! Est veniam minus totam dolore sed consequuntur,
+                at nemo. Lorem, ipsum dolor sit amet consectetur adipisicing elit. Laborum facere veritatis vel aut eos cumque
+                pariatur ipsam magnam et accusamus! Repellat fuga explicabo eveniet maxime nobis dolor ipsam iusto tenetur.</p>
+            <div class="button">
+                <a href="#"><i class="fa-solid fa-play"></i>Watch</a>
+                <a href="#"><i class="fa-solid fa-plus"></i>My List</a>
+            </div>
+        </div>
+        <div class="content the-tank">
+            <img src="images/bg-the-tank.jpeg" class="movie-title" alt="">
+            <h4><span>2023</span><span><i>15+</i></span><span>1h 40min</span><span>Horror</span></h4>
+            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Numquam labore suscipit itaque dolore tempora
+                architecto, ullam voluptatum at deleniti perspiciatis dolorum! Est veniam minus totam dolore sed consequuntur,
+                at nemo. Lorem, ipsum dolor sit amet consectetur adipisicing elit. Laborum facere veritatis vel aut eos cumque
+                pariatur ipsam magnam et accusamus! Repellat fuga explicabo eveniet maxime nobis dolor ipsam iusto tenetur.</p>
+            <div class="button">
+                <a href="#"><i class="fa-solid fa-play"></i>Watch</a>
+                <a href="#"><i class="fa-solid fa-plus"></i>My List</a>
+            </div>
+        </div>
+        <!-- content ends -->
+
+        <!-- carousel starts -->
+        <div class="carousel-box">
+            <div class="carousel">
+                <div class="carousel-item" onclick="changeBg('bg-little-mermaid.jpg','the-little-mermaid')">
+                    <img src="./images/movies/the-little-mermaid.jpeg" alt="">
+                </div>
+                <div class="carousel-item" onclick="changeBg('bg-65.jpeg','bg-65')">
+                    <img src="./images/movies/65.jpg" alt="">
+                </div>
+                <div class="carousel-item" onclick="changeBg('bg-the-covenant.jpeg','the-covenant')">
+                    <img src="./images/movies/the-covenant.jpg" alt="">
+                </div>
+                <div class="carousel-item" onclick="changeBg('bg-the-black-demon.jpeg','the-black-demon')">
+                    <img src="./images/movies/the-black-demon.jpg" alt="">
+                </div>
+                <div class="carousel-item" onclick="changeBg('bg-the-tank.jpeg','the-tank')">
+                    <img src="./images/movies/the-tank.jpeg" alt="">
+                </div>
+            </div>
+        </div>
+        <!-- carousel ends -->
+
+        <a href="#" class="play" onClick="toggleVideo();"><i class="fa-regular fa-circle-play"></i>Watch Trailer</a>
+
+        <ul class="sci">
+            <li><a href="#"><i class="fa-brands fa-facebook"></i></a></li>
+            <li><a href="#"><i class="fa-brands fa-youtube"></i></a></li>
+            <li><a href="#"><i class="fa-brands fa-twitter"></i></a></li>
+        </ul>
+     </div>
+
+     <div class="trailer">
+        <video src="./images/movies/12378825_1920_1080_25fps.mp4" muted controls="true" autoplay="true"></video>
+        <img src="./images/close.png" class="close" alt="" onclick="toggleVideo()">
+     </div>
+     <!-- banner ends -->
+
+     <script src="https://code.jquery.com/jquery-3.7.0.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+    <script src="Js/script.js"></script>
+    <script>
+          $(document).ready(function () {
+                $('.carousel').carousel();
+            });
+    </script>
+</body>
+</html>
